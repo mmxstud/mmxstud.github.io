@@ -1,5 +1,6 @@
 ---
-title: Projekte
+title: "IT- und Webprojekte"
+description: "Einblicke in die Projekte von Maximilian Schleich, darunter eine Webanwendung zur Analyse historischer Flugpreise."
 permalink: /projekte/
 ---
 

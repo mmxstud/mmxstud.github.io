@@ -1,5 +1,6 @@
 ---
-title: Start
+title: "Maximilian Schleich – IT-Projektleiter und Wirtschaftsinformatik-Student"
+description: "Ich bin Maximilian Schleich aus Kempten. Hier findest du meine Projekte, Erfahrungen in der IT-Projektleitung sowie Fotografie und Videoschnitt."
 headline: Ich bin Maximilian Schleich
 intro: IT-Projektleiter und Wirtschaftsinformatik-Student in Kempten. Schau dich gerne auf meiner Seite um.
 permalink: /

@@ -1,5 +1,6 @@
 ---
-title: Über mich
+title: "Über Maximilian Schleich"
+description: "Lerne Maximilian Schleich kennen: Wirtschaftsinformatik-Student, IT-Projektleiter und begeisterter Fotograf aus Kempten."
 permalink: /ueber-mich/
 ---
 
