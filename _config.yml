@@ -1,12 +1,9 @@
 title: "Maximilian Schleich"
 description: "Persönliche Website von Maximilian Schleich"
 lang: de
-# Für mmxstud.github.io leer lassen, für ein Projekt-Repo: "/repo-name"
-baseurl: ""
-url: "https://mmxstud.github.io"
 
 navigation:
-  - { title: Start, url: / }
+  - { title: Maximilian Schleich, url: / }
   - { title: Fotografie, url: /fotografie/ }
   - { title: Projekte, url: /projekte/ }
   - { title: Über mich, url: /ueber-mich/ }
@@ -15,4 +12,3 @@ defaults:
   - scope: { path: "" }
     values: { layout: default }
 
-exclude: [README.md]
