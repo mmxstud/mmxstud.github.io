@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">MGRMX Logo</title>
+  <rect width="800" height="450" fill="#fff"/>
+  <rect x="145" y="158" width="510" height="134" fill="none" stroke="#920022" stroke-width="10"/>
+  <text x="400" y="263" fill="#920022" font-family="Arial,Helvetica,sans-serif" font-size="94" font-weight="800" letter-spacing="1" text-anchor="middle">MGRMX</text>
+</svg>

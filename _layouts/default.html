@@ -8,16 +8,45 @@
 </head>
 <body>
   <header class="bar">
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <nav>
+    <div class="bar-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>{{ site.title }}</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
       {% for item in site.navigation %}
       <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
       {% endfor %}
-    </nav>
+      </nav>
+    </div>
   </header>
-  <div class="hero"><h1>{{ page.headline | default: page.title }}</h1>
-    {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}</div>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Wirtschaftsinformatik · IT-Projektleitung · Kempten</span>
+      <h1>{{ page.headline | default: page.title }}</h1>
+      {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
+      {% if page.url == "/" %}
+      <div class="hero-actions">
+        <a class="button" href="{{ '/projekte/' | relative_url }}">Projekte entdecken <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="{{ '/ueber-mich/' | relative_url }}">Mehr über mich</a>
+      </div>
+      {% endif %}
+    </div>
+  </section>
   <main class="sheet">{{ content }}</main>
-  <footer><a href="https://www.linkedin.com/in/maximilian-schleich/">LinkedIn</a> &nbsp; <a href="https://www.instagram.com/maxi.scxlch/">Instagram</a> &nbsp; <a href="https://github.com/mmxstud">GitHub</a><br>© {{ site.time | date: "%Y" }} {{ site.title }}</footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="footer-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <p>IT, Ideen und Einblicke aus Kempten im Allgäu.</p>
+      </div>
+      <nav aria-label="Social Media">
+        <a href="https://www.linkedin.com/in/maximilian-schleich/">LinkedIn</a>
+        <a href="https://www.instagram.com/maxi.scxlch/">Instagram</a>
+        <a href="https://github.com/mmxstud">GitHub</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">© {{ site.time | date: "%Y" }} {{ site.title }}</div>
+  </footer>
 </body>
 </html>

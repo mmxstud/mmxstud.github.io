@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">s’Scheunenlädle</title>
+  <desc id="desc">Logo mit einem kleinen Hofladen und dem Schriftzug Rund um die Uhr frisch.</desc>
+  <rect width="900" height="520" fill="#fff"/>
+  <path d="M206 269a244 244 0 0 1 488 0" fill="none" stroke="#292526" stroke-width="8"/>
+  <path d="M207 269h486" stroke="#292526" stroke-width="8"/>
+  <rect x="345" y="121" width="95" height="148" rx="8" fill="#f4f3ef" stroke="#181719" stroke-width="9"/>
+  <rect x="357" y="134" width="71" height="123" fill="#d5d4d0" stroke="#181719" stroke-width="5"/>
+  <path d="M367 145h51v35h-51zM367 188h51v33h-51zM367 228h51v29h-51z" fill="#f9f8f5" stroke="#181719" stroke-width="5"/>
+  <path d="M377 145v13l10-5 10 5v-13M377 197v12m19-12v12M377 237v12m19-12v12" fill="none" stroke="#181719" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="446" y="121" width="62" height="148" rx="8" fill="#d5d4d0" stroke="#181719" stroke-width="9"/>
+  <g fill="#181719">
+    <circle cx="461" cy="142" r="4"/><circle cx="477" cy="142" r="4"/><circle cx="493" cy="142" r="4"/>
+    <circle cx="461" cy="161" r="4"/><circle cx="477" cy="161" r="4"/><circle cx="493" cy="161" r="4"/>
+    <circle cx="461" cy="180" r="4"/><circle cx="477" cy="180" r="4"/><circle cx="493" cy="180" r="4"/>
+  </g>
+  <rect x="462" y="201" width="31" height="27" rx="2" fill="#f9f8f5" stroke="#181719" stroke-width="5"/>
+  <path d="M472 211v11m10-11v11" stroke="#181719" stroke-width="4"/>
+  <text x="450" y="354" fill="#181719" font-family="Georgia,'Times New Roman',serif" font-size="57" letter-spacing="2" text-anchor="middle">s’ SCHEUNENLÄDLE</text>
+  <path d="M143 392h115m384 0h115" stroke="#181719" stroke-width="3"/>
+  <text x="450" y="402" fill="#181719" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="4" text-anchor="middle">RUND UM DIE UHR FRISCH</text>
+</svg>

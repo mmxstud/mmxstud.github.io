@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Porsche 911 im Grünen</title>
+  <desc id="desc">Illustration eines weißen Sportwagens mit farbigen Rennstreifen vor einer grünen Parklandschaft.</desc>
+  <defs>
+    <linearGradient id="grass" x2="0" y2="1">
+      <stop stop-color="#53652d"/>
+      <stop offset=".42" stop-color="#314620"/>
+      <stop offset="1" stop-color="#18251c"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".15" y2="1">
+      <stop stop-color="#fafafa"/>
+      <stop offset=".5" stop-color="#d9dadd"/>
+      <stop offset="1" stop-color="#aeb3bb"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#16191d"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="tail" x2="0" y2="1">
+      <stop stop-color="#ff6b26"/>
+      <stop offset=".55" stop-color="#e52a18"/>
+      <stop offset="1" stop-color="#8d1118"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#grass)"/>
+  <path d="M0 150h900M0 235h900M0 330h900" stroke="#25351d" stroke-width="32" opacity=".5"/>
+  <path d="M88 0h95l178 362H267zM563 0h72l105 290h-67z" fill="#242522" opacity=".85"/>
+  <path d="M0 370q200-80 389 18v182H0zM690 300q123-35 210 12v170H690z" fill="#253a1b"/>
+  <path d="M0 498q170-62 355 0v175H0zM700 457q90-55 200 0v210H700z" fill="#40552a"/>
+  <path d="M0 657 310 405q78-57 176-75 111-20 201 22l213 120v628H0z" fill="url(#paint)" stroke="#979ba2" stroke-width="8"/>
+  <path d="M286 427q88-76 188-91 103-14 174 21l142 83-209 218-520-7z" fill="#e8e9eb"/>
+  <path d="M81 612 343 421q74-52 151-64l158 239-430 248z" fill="url(#glass)" stroke="#5c6067" stroke-width="11"/>
+  <path d="m351 424 170 3 105 166-432 218" fill="none" stroke="#83868c" stroke-width="12"/>
+  <path d="M457 385q134-51 270 42l-74 66-225-37z" fill="#fff" stroke="#b8bbc0" stroke-width="7"/>
+  <path d="m461 383 35-5 109 65-30 12z" fill="#19202a"/>
+  <path d="m530 371 30-7 103 58-25 14z" fill="#c83432"/>
+  <path d="m570 366 21-1 101 55-23 12z" fill="#d98a32"/>
+  <path d="m605 373 23 5 94 53-25 12z" fill="#222c43"/>
+  <path d="m178 792 461-238 79 28-436 287z" fill="#d5d7db"/>
+  <path d="m215 819 36 13 385-211 24 12-390 235-90-36z" fill="#20283e"/>
+  <path d="m252 832 31 13 385-213 22 12-385 234-78-30z" fill="#ce2631"/>
+  <path d="m285 845 27 11 386-215 21 12-385 234-67-27z" fill="#d78b32"/>
+  <path d="m313 857 24 11 390-216 18 12-390 233-56-23z" fill="#20283e"/>
+  <path d="M0 914q216 7 359 57l-78 129H0zM900 760l-126 51-7 289h133z" fill="#c4c7cc"/>
+  <path d="M0 1045q228-13 352 11l-23 44H0zM900 947l-176 58-33 95h242z" fill="#274879"/>
+  <path d="M322 1048q43-94 111-125l280-2q47 44 55 119l-55 73H300z" fill="#721a1c" stroke="#17191c" stroke-width="12"/>
+  <path d="M361 1035q35-68 82-77l246 2q35 33 44 81l-32 42H336z" fill="url(#tail)" stroke="#aa291d" stroke-width="6"/>
+  <path d="M377 1023h331M364 1056h358" stroke="#ffb245" stroke-width="8" opacity=".7"/>
+  <path d="m314 914 88 16-16 54-119-37z" fill="#e7444b" stroke="#6f111b" stroke-width="8"/>
+  <path d="M320 924 377 935l-14 34-85-25z" fill="#ff5944"/>
+  <path d="M220 824q-55 69-70 150l-31 89h177l53-89 41-122z" fill="#f3f3f4" stroke="#91959c" stroke-width="8"/>
+  <path d="M0 1081h900v19H0z" fill="#171b20"/>
+</svg>

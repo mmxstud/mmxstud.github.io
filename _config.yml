@@ -2,7 +2,7 @@ title: "Maximilian Schleich"
 description: "Persönliche Website von Maximilian Schleich – IT-Projektleiter, Wirtschaftsinformatik-Student in Kempten, Projekte und Fotografie."
 lang: de
 url: "https://mmxstud.github.io"
-baseurl: "/mschleich.github.io"
+baseurl: ""
 
 plugins:
   - jekyll-seo-tag

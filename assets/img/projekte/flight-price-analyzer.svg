@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Flight Price Analyzer V2</title>
+  <desc id="desc">Dunkle Codeansicht einer JavaScript-Datei aus dem Flight Price Analyzer.</desc>
+  <rect width="960" height="600" fill="#0d1117"/>
+  <rect width="960" height="68" fill="#161b22"/>
+  <path d="M0 67.5h960" stroke="#30363d"/>
+  <text x="30" y="42" fill="#58a6ff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">FlightPriceAnalyzerV2</text>
+  <text x="262" y="42" fill="#8b949e" font-family="system-ui,sans-serif" font-size="18">/ src / services /</text>
+  <text x="440" y="42" fill="#f0f6fc" font-family="ui-monospace,monospace" font-size="18">analysis.js</text>
+  <rect x="24" y="86" width="912" height="50" rx="8" fill="#161b22" stroke="#30363d"/>
+  <circle cx="49" cy="111" r="11" fill="#21262d" stroke="#484f58"/>
+  <text x="70" y="117" fill="#f0f6fc" font-family="system-ui,sans-serif" font-size="15" font-weight="600">mmxstud</text>
+  <text x="153" y="117" fill="#8b949e" font-family="system-ui,sans-serif" font-size="15">Add flight price analyzer app</text>
+  <rect x="24" y="153" width="912" height="423" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <rect x="25" y="154" width="910" height="48" rx="8" fill="#161b22"/>
+  <path d="M25 201.5h910" stroke="#30363d"/>
+  <rect x="39" y="163" width="72" height="29" rx="6" fill="#21262d" stroke="#484f58"/>
+  <text x="58" y="183" fill="#f0f6fc" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Code</text>
+  <text x="126" y="183" fill="#8b949e" font-family="system-ui,sans-serif" font-size="14">Blame</text>
+  <text x="210" y="182" fill="#8b949e" font-family="ui-monospace,monospace" font-size="13">280 lines · 8.6 KB</text>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">
+    <g fill="#8b949e" text-anchor="end">
+      <text x="73" y="231">1</text><text x="73" y="261">2</text><text x="73" y="291">3</text>
+      <text x="73" y="321">4</text><text x="73" y="351">5</text><text x="73" y="381">6</text>
+      <text x="73" y="411">7</text><text x="73" y="441">8</text><text x="73" y="471">9</text>
+      <text x="73" y="501">10</text><text x="73" y="531">11</text>
+    </g>
+    <text x="96" y="231" fill="#ff7b72">const</text><text x="145" y="231" fill="#f0f6fc"> puppeteer = require(</text><text x="319" y="231" fill="#a5d6ff">"puppeteer-core"</text><text x="448" y="231" fill="#f0f6fc">);</text>
+    <text x="96" y="261" fill="#ff7b72">const</text><text x="145" y="261" fill="#f0f6fc"> config = require(</text><text x="300" y="261" fill="#a5d6ff">"../config"</text><text x="384" y="261" fill="#f0f6fc">);</text>
+    <text x="96" y="291" fill="#ff7b72">const</text><text x="145" y="291" fill="#f0f6fc"> {</text><text x="96" y="321" fill="#f0f6fc">  formatDate,</text>
+    <text x="96" y="351" fill="#f0f6fc">  daysBetweenUtc,</text><text x="96" y="381" fill="#f0f6fc">  addDays,</text>
+    <text x="96" y="411" fill="#f0f6fc">  parseIsoDate,</text><text x="96" y="441" fill="#f0f6fc">} = require(</text>
+    <text x="192" y="441" fill="#a5d6ff">"../utils/dates"</text><text x="322" y="441" fill="#f0f6fc">);</text>
+    <text x="96" y="471" fill="#ff7b72">function</text><text x="176" y="471" fill="#d2a8ff"> buildSampleDates</text><text x="322" y="471" fill="#f0f6fc">(startDate, endDate) {</text>
+    <text x="96" y="501" fill="#ff7b72">  const</text><text x="157" y="501" fill="#f0f6fc"> prices = analyzeHistoricalPrices();</text>
+    <text x="96" y="531" fill="#ff7b72">  return</text><text x="171" y="531" fill="#f0f6fc"> findBestBookingWindow(prices);</text>
+  </g>
+</svg>
