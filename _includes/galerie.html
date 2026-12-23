@@ -1,0 +1,8 @@
+<div class="cards">
+{% assign ordner = "/assets/img/" | append: include.ordner | append: "/" %}
+{% for bild in site.static_files %}
+  {% if bild.path contains ordner and bild.name != ".gitkeep" %}
+  <img src="{{ bild.path | relative_url }}" alt="{{ bild.basename | replace: '-', ' ' }}" loading="lazy">
+  {% endif %}
+{% endfor %}
+</div>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      {% for item in site.navigation %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <div class="hero"><h1>{{ page.headline | default: page.title }}</h1>
+    {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}</div>
+  <main class="sheet">{{ content }}</main>
+  <footer><a href="https://www.linkedin.com/in/maximilian-schleich/">LinkedIn</a> &nbsp; <a href="https://www.instagram.com/maxi.scxlch/">Instagram</a> &nbsp; <a href="https://github.com/mmxstud">GitHub</a><br>© {{ site.time | date: "%Y" }} {{ site.title }}</footer>
+</body>
+</html>
